@@ -1,0 +1,25 @@
+h1
+{
+	color: darkblue;
+	background-color: lightblue; 
+	text-align: center; 
+	font-family: papyrus;
+}
+
+a:link, a:visited
+		{
+			color: whitesmoke; 
+			background-color: darkblue;
+			text-decoration: none;
+			text-align: center;
+			padding: 15px;
+			display: inline-block;
+			border-radius: 15px;
+			margin-right: 8px;
+		}
+
+		a:hover, a:active
+		{
+			color: darkgoldenrod;
+			background-color: skyblue;
+		}

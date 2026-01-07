@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>My Family</title>
+
+	<style>
+		
+		h1
+		{
+			color: darkblue;
+			background-color: lightblue; 
+			text-align: center; 
+			font-family: papyrus;
+		}
+
+
+		table, tr, td 
+		{
+			border: 2px solid darkred;
+			border-collapse: collapse;
+			color: darkblue;
+			background-color: lightblue; 
+			text-align: center; 
+			font-family: papyrus;
+		}
+
+		.family-box
+		{
+			width: 75%;
+			margin: 0 auto;
+		}
+
+		
+		a:link, a:visited
+		{
+			color: whitesmoke; 
+			background-color: darkblue;
+			text-decoration: none;
+			text-align: center;
+			padding: 15px;
+			display: inline-block;
+			border-radius: 15px;
+			margin-right: 8px;
+		}
+
+		a:hover, a:active
+		{
+			color: darkgoldenrod;
+			background-color: skyblue;
+		}
+
+		
+
+	</style>
+
+	<h1>ABOUT MY FAMILY</h1>
+
+
+</head>
+<body>
+
+	<a href="index.html" target="_blank"> Home </a>
+    <a href="aboutme.html" target="_blank"> About </a>
+    <a href="education.html" target="_blank"> Education</a>
+    <a href="contact.html">Contact</a>
+    <a href="mygalery.html" target="_blank"> Galery </a>
+
+	<h1>My Lovely Family</h1>
+
+
+	<table class="family-box">
+
+		<tr>
+			<td width="30" align="center" valign="middle">
+
+		<script>
+		function myfamily(n)
+		{
+			var pict;
+			if (n==1)
+			{
+				pict="gambar/abah.jpeg"
+			}
+			else
+			{
+				pict="gambar/f1.jpeg"
+			}
+			document.getElementById('family').src=pict;
+
+		}
+	</script>
+
+
+
+	<img src="gambar/abah.jpeg" width="200" height="200" id="family">
+
+	<p>
+		<button type="button" onclick="myfamily(1)"> Gambar 1</button>
+		<button type="button" onclick="myfamily(5)">Gambar 2</button>
+	</p>
+
+			</td>
+
+			<td width="40%" valign="middle">
+				
+            <p><b>Father:</b>Mohd Khildin Bin Yusof</p>
+            <p><b> Daughter:</b> Nik Siti Hajar Binti Mohd Khildin
+            <p><b>States:</b> Kelantan
+			</td>
+		</tr>
+
+		<tr>
+			<td width="30" align="center" valign="middle">
+	
+		<script>
+		function abgjoe(n)
+		{
+			var pict;
+			if (n==1)
+			{
+				pict="gambar/abgjoe.jpeg"
+			}
+			else
+			{
+				pict="gambar/abgjoe2.jpeg"
+			}
+			document.getElementById('abgjoe').src=pict;
+
+		}
+	</script>
+
+
+
+	<img src="gambar/abgjoe.jpeg" width="200" height="200" id="abgjoe">
+
+	<p>
+		<button type="button" onclick="abgjoe(1)"> Gambar 1</button>
+		<button type="button" onclick="abgjoe(5)">Gambar 2</button>
+	</p>
+			</td>
+
+			<td width="40%" valign="middle">
+				
+            <p><b>Name:</b> Muhamad Hafizol Bin Mohd Khildin</p>
+            <p><b>Age:</b> 35 Years Old
+            <p><b>States:</b> Bangi, Selangor
+            <p><b>Family:</b> 1 Daughter</p>
+			</td>
+		</tr>
+
+
+		<tr>
+			<td width="30" align="center" valign="middle">
+	
+		<script>
+		function abgja(n)
+		{
+			var pict;
+			if (n==1)
+			{
+				pict="gambar/abgja.jpeg"
+			}
+			else
+			{
+				pict="gambar/abgja2.jpeg"
+			}
+			document.getElementById('abgja').src=pict;
+
+		}
+	</script>
+
+
+
+	<img src="gambar/abgja.jpeg" width="200" height="200" id="abgja">
+
+	<p>
+		<button type="button" onclick="abgja(1)"> Gambar 1</button>
+		<button type="button" onclick="abgja(5)">Gambar 2</button>
+	</p>
+			</td>
+
+			<td width="40%" valign="middle">
+				
+            <p><b>Name:</b> Muhammad Hafizal Bin Mohd Khildin</p>
+            <p><b>Age:</b> 33 Years Old
+            <p><b>States:</b> Shah Alam, Selangor
+            <p><b>Family:</b> 1 Daughter 1 Son</p>
+			</td>
+		</tr>
+		
+		<tr>
+			<td width="30" align="center" valign="middle">
+
+		<script>
+		function abgyie(n)
+		{
+			var pict;
+			if (n==1)
+			{
+				pict="gambar/abgyie.jpeg"
+			}
+			else
+			{
+				pict="gambar/abgyie2.jpeg"
+			}
+			document.getElementById('abgyie').src=pict;
+
+		}
+	</script>
+
+
+
+	<img src="gambar/abgyie.jpeg" width="200" height="200" id="abgyie">
+
+	<p>
+		<button type="button" onclick="abgyie(1)"> Gambar 1</button>
+		<button type="button" onclick="abgyie(5)">Gambar 2</button>
+	</p>
+			</td>
+
+			<td width="40%" valign="middle">
+				
+            <p><b>Name:</b> Muhammad Hafiqri Bin Mohd Khildin</p>
+            <p><b>Age:</b> 31 Years Old
+            <p><b>States:</b> Serai Wangi, Kedah
+            <p><b>Family:</b> 2 Son</p>
+			</td>
+		</tr>
+
+		<tr>
+			<td width="30" align="center" valign="middle">
+			<script>
+		function abgmi(n)
+		{
+			var pict;
+			if (n==1)
+			{
+				pict="gambar/abgmi.jpeg"
+			}
+			else
+			{
+				pict="gambar/abgmi2.jpeg"
+			}
+			document.getElementById('abgmi').src=pict;
+
+		}
+	</script>
+
+
+
+	<img src="gambar/abgmi.jpeg" width="200" height="200" id="abgmi">
+
+	<p>
+		<button type="button" onclick="abgmi(1)"> Gambar 1</button>
+		<button type="button" onclick="abgmi(5)">Gambar 2</button>
+	</p>
+			</td>
+
+			<td width="40%" valign="middle">
+				
+            <p><b>Name:</b> Muhammad Hakimi Bin Mohd Khildin</p>
+            <p><b>Age:</b> 26 Years Old
+            <p><b>States:</b> Pulau Pinang
+			</td>
+		</tr>
+	</table>
+
+</body>
+</html>
